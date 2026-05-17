@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model artifacts
+*.h5
+*.keras
+*.ckpt
+*.ckpt.index
+*.ckpt.data-*
+
+# TensorBoard logs
+logs/
+*.tfevents.*
+
+# Large datasets
+images/
